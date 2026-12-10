@@ -1,0 +1,11 @@
+{
+  "name": "oci-mao-native11",
+  "main": "worker.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*", "/health"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "oci-mao-native","database_id": "13285137-50fa-40e7-bde3-f3d16aaa6829" }],
+  "secrets": { "required": ["ADMIN_PASSWORD", "DATA_KEY"] },
+  "triggers": { "crons": ["* * * * *"] }
+}
